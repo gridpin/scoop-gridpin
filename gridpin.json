@@ -1,12 +1,12 @@
 {
-  "version": "0.11.0",
-  "description": "Offline geocoder: addresses to coordinates from a country sheet",
+  "version": "0.12.0",
+  "description": "Offline geocoder and reverse geocoder: one local file per country, no API key, no server",
   "homepage": "https://gridpin.dev",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/gridpin/gridpin/releases/download/v0.11.0/gridpin-x86_64-pc-windows-msvc.zip",
-      "hash": "a0a09cea6d76cfd352d6d5f101691a3792502d34f96b4f3c9cf0e1da6e7b3f3a"
+      "url": "https://github.com/gridpin/gridpin/releases/download/v0.12.0/gridpin-x86_64-pc-windows-msvc.zip",
+      "hash": "b2baaf5eb65cd77a8e78cf98eed67d54c114ac3c33b390c075100ebe2a4a84d4"
     }
   },
   "bin": "gridpin.exe",
